@@ -1,9 +1,0 @@
-/out/
-/build/
-*.user
-*.log
-*.pdb
-*.tmp
-*.msi
-*.exe
-.vs/
