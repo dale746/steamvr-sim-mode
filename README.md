@@ -8,7 +8,7 @@ Keep the floating **Resume Game** dashboard out of the cockpit when you race wit
 
 ## Install and use
 
-1. **[Download SteamVR-Sim-Mode-0.1.0-x64.zip](https://github.com/dale746/steamvr-sim-mode/releases/download/v0.1.0/SteamVR-Sim-Mode-0.1.0-x64.zip)** from the [preview release](https://github.com/dale746/steamvr-sim-mode/releases/tag/v0.1.0). Extract the ZIP and double-click the MSI inside. GitHub’s source code archives don’t include the installer.
+1. **[Download SteamVR-Sim-Mode-0.1.0-x64.zip](https://github.com/dale746/steamvr-sim-mode/raw/6766f2a42ad177272c1fc16eb6d128e3f459f0f2/SteamVR-Sim-Mode-0.1.0-x64.zip)**. Extract the ZIP and double-click the MSI inside. The green **Code** button downloads the source only.
 2. Double-click **Sim Mode for SteamVR** on your desktop. The crossed-out headset in the Windows notification area means the helper is on. Check the hidden icons if needed.
 3. Start SteamVR and your sim in VR as usual. You can also start the helper during a session.
 4. To use the dashboard in a sim, right-click the tray icon and select **Turn off sim mode**. Alternatively, open the shortcut again and choose **Yes**.
@@ -16,6 +16,8 @@ Keep the floating **Resume Game** dashboard out of the cockpit when you race wit
 Signing out or restarting Windows switches it off. Closing a game leaves it waiting for your next supported VR session. It makes no changes to SteamVR settings or Windows startup.
 
 This is an unsigned preview. Windows may display a publisher warning. Only install a copy from a source you trust. If you have an earlier helper that does the same job, turn that off first.
+
+The [downloads branch](https://github.com/dale746/steamvr-sim-mode/tree/downloads) contains the Windows ZIP and its SHA-256 checksum.
 
 ## What it recognises
 
